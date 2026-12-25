@@ -1,0 +1,25 @@
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;color:#fff;isolation:isolate}
+.hero-bg{position:absolute;inset:-5% 0;z-index:-2;translate:0 var(--shift,0)}
+.hero-bg img{width:100%;height:100%;object-fit:cover;animation:zoom 18s var(--ease) both}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,20,14,.82),rgba(10,20,14,.35))}
+.hero h1{color:#fff;max-width:14ch}
+.hero-text>*{animation:rise .9s var(--ease) both}.hero-text>p{animation-delay:.2s}.hero-text>.actions{animation-delay:.4s}
+.actions{display:flex;flex-wrap:wrap;gap:var(--space-2)}.hero-outline{background:transparent;border-color:#C5A66A;color:#fff}.hero .btn:hover{color:#fff}
+.scroll-cue{position:absolute;bottom:1.5rem;left:50%;translate:-50%;color:#fff;font:600 var(--text-sm) var(--font-nav);text-decoration:none;text-align:center}
+.scroll-cue::after{content:"";display:block;width:1px;height:2.5rem;margin:.4rem auto 0;background:#C5A66A;animation:cue 1.8s infinite}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.1)}}
+@keyframes rise{from{opacity:0;transform:translateY(1.5rem)}}
+@keyframes cue{50%{transform:scaleY(.35);transform-origin:top}}
+.split{display:grid;gap:var(--space-4);align-items:center}
+@media (min-width:52rem){.split{grid-template-columns:1.2fr 1fr}}
+.approach{background:var(--surface);border-block:1px solid var(--line)}
+.masonry{columns:3 15rem;column-gap:var(--space-2)}
+.masonry button{display:block;width:100%;margin:0 0 var(--space-2);padding:0;border:0;overflow:hidden;cursor:zoom-in;break-inside:avoid}
+.masonry img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform var(--slow)}
+.masonry button:nth-child(3n+1) img{aspect-ratio:3/4}
+.masonry button:hover img{transform:scale(1.05)}
+.lightbox{width:min(92vw,70rem);padding:0;border:0;background:transparent;text-align:center}
+.lightbox::backdrop{background:rgba(5,10,7,.9)}.lightbox img{width:100%;max-height:75vh;object-fit:contain}
+.lightbox div{display:flex;justify-content:center;gap:var(--space-2);padding:var(--space-2)}.lightbox .btn:hover{background:#142B20;color:#fff}
+.cta{background:linear-gradient(rgba(10,20,14,.6),rgba(10,20,14,.6)),url("https://images.pexels.com/photos/31748052/pexels-photo-31748052.jpeg?auto=compress&cs=tinysrgb&w=1280") center/cover,url(cta.svg) center/cover;color:#fff;text-align:center}
+.cta h2{color:#fff}.cta .btn:hover{color:#fff}

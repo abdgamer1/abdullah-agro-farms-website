@@ -1,0 +1,27 @@
+/* A: Premium Light (default) */
+:root,[data-theme="light"]{color-scheme:light;
+  --bg:#F5F1E7; --surface:#FFF; --text:#142B20; --muted:#4A5C50; --heading:#234B35;
+  --accent:#C5A66A; --accent-text:#73592A; --btn-bg:#234B35; --btn-text:#FFF;
+  --line:#D9D2BF; --focus:#234B35; --overlay:rgba(16,27,22,.55);}
+/* B: Corporate Dark */
+[data-theme="dark"]{color-scheme:dark;
+  --bg:#101B16; --surface:#142B20; --text:#FFF; --muted:#BCC8C0; --heading:#FFF;
+  --accent:#C5A66A; --accent-text:#D4B87E; --btn-bg:#C5A66A; --btn-text:#101B16;
+  --line:#2C4638; --focus:#D4B87E; --overlay:rgba(8,14,11,.65);}
+/* C: Natural Earth */
+[data-theme="earth"]{color-scheme:light;
+  --bg:#EDE3CF; --surface:#F8F2E4; --text:#35291C; --muted:#5E4E3B; --heading:#6B4A2F;
+  --accent:#5C6B32; --accent-text:#4A5728; --btn-bg:#5C6B32; --btn-text:#FFF;
+  --line:#CDBD9C; --focus:#6B4A2F; --overlay:rgba(53,41,28,.55);}
+/* System preference, only when no theme has been chosen */
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme]){color-scheme:dark;
+    --bg:#101B16; --surface:#142B20; --text:#FFF; --muted:#BCC8C0; --heading:#FFF;
+    --accent-text:#D4B87E; --btn-bg:#C5A66A; --btn-text:#101B16;
+    --line:#2C4638; --focus:#D4B87E; --overlay:rgba(8,14,11,.65);}
+}
+/* D: Premium Dark, black and gold */
+[data-theme="premium"]{color-scheme:dark;
+  --bg:#0A0A09; --surface:#151411; --text:#F5F1E7; --muted:#BDB6A4; --heading:#E3C787;
+  --accent:#C5A66A; --accent-text:#E3C787; --btn-bg:#C5A66A; --btn-text:#0A0A09;
+  --line:#3A3322; --focus:#E3C787; --deep:#050504; --overlay:rgba(0,0,0,.7);}

@@ -1,0 +1,23 @@
+/* Foundation tokens. Theme colours are in themes.css. */
+:root{
+  --forest:#234B35; --deep:#142B20; --night:#101B16; --gold:#C5A66A; --ivory:#F5F1E7; --white:#FFF;
+  --olive:#5C6B32; --beige:#EDE3CF; --earth:#6B4A2F;
+
+  --font-head:"Cormorant Garamond",Georgia,serif;
+  --font-body:"Inter",system-ui,sans-serif;
+  --font-nav:"Manrope",system-ui,sans-serif;
+
+  --text-sm:.875rem; --text-base:1rem; --text-lg:1.25rem;
+  --text-h3:clamp(1.5rem,1.3rem + .8vw,2rem);
+  --text-h2:clamp(2rem,1.6rem + 1.8vw,3.25rem);
+  --text-h1:clamp(2.75rem,1.8rem + 4.2vw,5.5rem);
+  --lh-tight:1.08; --lh-body:1.65; --track-nav:.02em;
+
+  --space-1:.5rem; --space-2:1rem; --space-3:1.5rem; --space-4:2.5rem; --space-5:4rem;
+  --space-section:clamp(4rem,9vw,8rem);
+  --container:75rem; --measure:65ch;
+
+  --radius-sm:2px; --radius-md:6px;
+  --ease:cubic-bezier(.22,.61,.36,1); --fast:180ms; --slow:450ms;
+  --z-nav:100; --z-overlay:200;
+}

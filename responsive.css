@@ -1,0 +1,17 @@
+html{-webkit-text-size-adjust:100%}
+h1,h2,h3,p,a{overflow-wrap:break-word}
+@media (max-width:30rem){.actions .btn{width:100%;justify-content:center}.brand img{width:145px}.masonry{columns:1}.lightbox div{flex-wrap:wrap}.scroll-cue{display:none}}
+@media (min-width:100rem){:root{--container:85rem}}
+@media (min-width:64rem) and (max-width:75rem){.nav>ul{gap:var(--space-2)}.brand img{width:140px}}
+/* one-page layout and tighter spacing */
+:root{--space-section:clamp(2.25rem,4.5vw,4rem)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+[id]{scroll-margin-top:4.5rem}
+.anchor{padding-top:var(--space-section)}.block-title{margin:0}
+.anchor>.section{padding-block:var(--space-4)}.anchor>.band{margin-bottom:0}
+main>section.container+section.container{padding-top:0}
+.site-footer{padding-block:var(--space-4) 5rem}
+@media (min-width:52rem){.split.leader{grid-template-columns:20rem 1fr}}
+/* four items: 2x2 or one row, never 3 + 1 */
+@media (min-width:36rem){.grid:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}}
+@media (min-width:64rem){.grid:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}}
